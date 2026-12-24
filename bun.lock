@@ -7,8 +7,8 @@
       "devDependencies": {
         "@eslint/js": "~10.0.1",
         "@sudobility/di": "^1.5.91",
-        "@sudobility/mixr_client": "^0.1.59",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/mixr_client": "^0.1.60",
+        "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": "~5.104.5",
         "@testing-library/react": "~16.3.3",
         "@types/node": "~26.6.5",
@@ -27,8 +27,8 @@
       },
       "peerDependencies": {
         "@sudobility/di": "^1.5.91",
-        "@sudobility/mixr_types": "^0.0.36",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/mixr_types": "^0.0.37",
+        "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": ">=5.0.0",
         "react": ">=18.0.0",
         "zustand": ">=5.0.0",
@@ -306,11 +306,11 @@
 
     "@sudobility/di": ["@sudobility/di@1.5.91", "https://npm.pkg.github.com/download/@sudobility/di/1.5.91/5bdccb64b98d44119f84f0148e2a8c36a0d2e03a", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.2", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-9iC5Ug9SiO4bm+RvuvhHRu1WaxWb1XMkM0atsSdshTD3lh4DHZqWuTa7khScWwljaiuV7E/8YRVnxIkHoz2+aQ=="],
 
-    "@sudobility/mixr_client": ["@sudobility/mixr_client@0.1.59", "https://npm.pkg.github.com/download/@sudobility/mixr_client/0.1.59/a68230cde45d550fb873b74c0379c3abda368b3a", { "peerDependencies": { "@sudobility/di": "^1.5.91", "@sudobility/mixr_types": "^0.0.36", "@sudobility/types": "^1.11.2", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0", "zustand": ">=5.0.0" } }, "sha512-k4HhBZ4txemF0GtKmffsFY7TcC/c2YBe0FTIN2jfdsGtW14ks7UzpUJjbcZRwICxJ0NIJrU+cPMgS9xSodDSlw=="],
+    "@sudobility/mixr_client": ["@sudobility/mixr_client@0.1.60", "https://npm.pkg.github.com/download/@sudobility/mixr_client/0.1.60/846627e08bda3bc7eddd82b48f70021968255ea1", { "peerDependencies": { "@sudobility/di": "^1.5.91", "@sudobility/mixr_types": "^0.0.37", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0", "zustand": ">=5.0.0" } }, "sha512-XekL53NousFVHzMCg75wyExbhG8Q1DwMcC7sIXC3YGpU4h22HoxTwpPG4whYvvXiiFdSn/jL4UYPO4GSZJs0SA=="],
 
     "@sudobility/mixr_types": ["@sudobility/mixr_types@0.0.30", "https://npm.pkg.github.com/download/@sudobility/mixr_types/0.0.30/49117a953ec527f1d96d471c110c8732e98cb90d", { "peerDependencies": { "@sudobility/types": "^1.9.76" } }, "sha512-SqO2zFs43COPrjCu/Htf5lFLmrrCOIiGjSgRAUtWabC9abYLWFD8Qa4qvDY5/M/foQ0I5i533n1znuJF5b4Ijw=="],
 
-    "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
+    "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
     "@tanstack/query-core": ["@tanstack/query-core@5.104.5", "", {}, "sha512-Q94gI8Opd+CbdVNOdj8ZCyV8WqLYitrDq1t96Xc8WZT6lY0r5iRnJLXYDxMex7EEf2v+mXvn4FcjaBKSxXZQ9A=="],
 
